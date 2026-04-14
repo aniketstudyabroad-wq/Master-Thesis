@@ -1,0 +1,272 @@
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,material_loss,Yes
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,surface_wear,No
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,crack_fracture,No
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,deformation_distortion,Yes
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,broken_feature,No
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,seizure_motion_impairment,No
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,dimensional_deviation,No
+Turbocharger Core / THWA,Damaged wastegate crank,Damage mechanism,contamination_deposit,No
+Turbocharger Core / THWA,Damaged wastegate crank,Affected zone,structural_section,Yes
+Turbocharger Core / THWA,Damaged wastegate crank,Restoration need,material_build_up_needed,Yes
+Turbocharger Core / THWA,Damaged wastegate crank,Verification burden,verification_complexity,Medium
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,material_loss,No
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,surface_wear,No
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,crack_fracture,No
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,deformation_distortion,Yes
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,broken_feature,No
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,seizure_motion_impairment,Yes
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,dimensional_deviation,Yes
+Turbocharger Core / THWA,Excessive radial play,Damage mechanism,contamination_deposit,No
+Turbocharger Core / THWA,Excessive radial play,Affected zone,rotating_surface,Yes
+Turbocharger Core / THWA,Excessive radial play,Verification burden,verification_complexity,High
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,material_loss,No
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,surface_wear,No
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,crack_fracture,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,deformation_distortion,No
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,broken_feature,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,seizure_motion_impairment,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,dimensional_deviation,No
+Turbocharger Core / THWA,Shaft seized or broken,Damage mechanism,contamination_deposit,No
+Turbocharger Core / THWA,Shaft seized or broken,Affected zone,rotating_surface,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Restoration need,local_feature_reconstruction_needed,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Restoration need,replacement_only_likely,Yes
+Turbocharger Core / THWA,Shaft seized or broken,Verification burden,verification_complexity,Low
+Bearing Housing,Radial cracks,Damage mechanism,material_loss,No
+Bearing Housing,Radial cracks,Damage mechanism,surface_wear,No
+Bearing Housing,Radial cracks,Damage mechanism,crack_fracture,Yes
+Bearing Housing,Radial cracks,Damage mechanism,deformation_distortion,No
+Bearing Housing,Radial cracks,Damage mechanism,broken_feature,No
+Bearing Housing,Radial cracks,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Radial cracks,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Radial cracks,Damage mechanism,contamination_deposit,No
+Bearing Housing,Radial cracks,Restoration need,crack_repair_needed,Yes
+Bearing Housing,Radial cracks,Verification burden,verification_complexity,Medium
+Bearing Housing,Fretting wear,Damage mechanism,material_loss,Yes
+Bearing Housing,Fretting wear,Damage mechanism,surface_wear,Yes
+Bearing Housing,Fretting wear,Damage mechanism,crack_fracture,No
+Bearing Housing,Fretting wear,Damage mechanism,deformation_distortion,No
+Bearing Housing,Fretting wear,Damage mechanism,broken_feature,No
+Bearing Housing,Fretting wear,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Fretting wear,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Fretting wear,Damage mechanism,contamination_deposit,No
+Bearing Housing,Fretting wear,Affected zone,structural_section,Yes
+Bearing Housing,Fretting wear,Restoration need,surface_finishing_needed,Yes
+Bearing Housing,Fretting wear,Verification burden,verification_complexity,Medium
+Bearing Housing,Speed probe bore damage,Damage mechanism,material_loss,Yes
+Bearing Housing,Speed probe bore damage,Damage mechanism,surface_wear,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,crack_fracture,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,deformation_distortion,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,broken_feature,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Speed probe bore damage,Damage mechanism,contamination_deposit,No
+Bearing Housing,Speed probe bore damage,Affected zone,structural_section,Yes
+Bearing Housing,Speed probe bore damage,Affected zone,bore_seat,Yes
+Bearing Housing,Speed probe bore damage,Affected zone,sensing_feature,Yes
+Bearing Housing,Speed probe bore damage,Restoration need,material_build_up_needed,Yes
+Bearing Housing,Speed probe bore damage,Verification burden,verification_complexity,High
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,material_loss,Yes
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,surface_wear,No
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,crack_fracture,No
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,deformation_distortion,No
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,broken_feature,No
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,dimensional_deviation,Yes
+Bearing Housing,Bore damage after machining >22.522mm,Damage mechanism,contamination_deposit,No
+Bearing Housing,Bore damage after machining >22.522mm,Affected zone,structural_section,Yes
+Bearing Housing,Bore damage after machining >22.522mm,Affected zone,bore_seat,Yes
+Bearing Housing,Bore damage after machining >22.522mm,Restoration need,material_build_up_needed,Yes
+Bearing Housing,Bore damage after machining >22.522mm,Verification burden,verification_complexity,High
+Bearing Housing,Bearing pod broken,Damage mechanism,material_loss,No
+Bearing Housing,Bearing pod broken,Damage mechanism,surface_wear,No
+Bearing Housing,Bearing pod broken,Damage mechanism,crack_fracture,Yes
+Bearing Housing,Bearing pod broken,Damage mechanism,deformation_distortion,No
+Bearing Housing,Bearing pod broken,Damage mechanism,broken_feature,Yes
+Bearing Housing,Bearing pod broken,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Bearing pod broken,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Bearing pod broken,Damage mechanism,contamination_deposit,No
+Bearing Housing,Bearing pod broken,Affected zone,structural_section,Yes
+Bearing Housing,Bearing pod broken,Affected zone,bore_seat,Yes
+Bearing Housing,Bearing pod broken,Restoration need,local_feature_reconstruction_needed,Yes
+Bearing Housing,Bearing pod broken,Restoration need,replacement_only_likely,Yes
+Bearing Housing,Bearing pod broken,Verification burden,verification_complexity,Low
+Bearing Housing,Turbine wheel wear,Damage mechanism,material_loss,Yes
+Bearing Housing,Turbine wheel wear,Damage mechanism,surface_wear,Yes
+Bearing Housing,Turbine wheel wear,Damage mechanism,crack_fracture,No
+Bearing Housing,Turbine wheel wear,Damage mechanism,deformation_distortion,No
+Bearing Housing,Turbine wheel wear,Damage mechanism,broken_feature,No
+Bearing Housing,Turbine wheel wear,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Turbine wheel wear,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Turbine wheel wear,Damage mechanism,contamination_deposit,No
+Bearing Housing,Turbine wheel wear,Affected zone,rotating_surface,Yes
+Bearing Housing,Turbine wheel wear,Restoration need,surface_finishing_needed,Yes
+Bearing Housing,Turbine wheel wear,Verification burden,verification_complexity,Medium
+Bearing Housing,Thrust face cracking,Damage mechanism,material_loss,No
+Bearing Housing,Thrust face cracking,Damage mechanism,surface_wear,No
+Bearing Housing,Thrust face cracking,Damage mechanism,crack_fracture,Yes
+Bearing Housing,Thrust face cracking,Damage mechanism,deformation_distortion,No
+Bearing Housing,Thrust face cracking,Damage mechanism,broken_feature,No
+Bearing Housing,Thrust face cracking,Damage mechanism,seizure_motion_impairment,No
+Bearing Housing,Thrust face cracking,Damage mechanism,dimensional_deviation,No
+Bearing Housing,Thrust face cracking,Damage mechanism,contamination_deposit,No
+Bearing Housing,Thrust face cracking,Restoration need,crack_repair_needed,Yes
+Bearing Housing,Thrust face cracking,Verification burden,verification_complexity,Medium
+Turbine Housing,Flange welded,Damage mechanism,material_loss,No
+Turbine Housing,Flange welded,Damage mechanism,surface_wear,No
+Turbine Housing,Flange welded,Damage mechanism,crack_fracture,No
+Turbine Housing,Flange welded,Damage mechanism,deformation_distortion,No
+Turbine Housing,Flange welded,Damage mechanism,broken_feature,No
+Turbine Housing,Flange welded,Damage mechanism,seizure_motion_impairment,No
+Turbine Housing,Flange welded,Damage mechanism,dimensional_deviation,No
+Turbine Housing,Flange welded,Damage mechanism,contamination_deposit,No
+Turbine Housing,Flange welded,Affected zone,structural_section,Yes
+Turbine Housing,Flange welded,Affected zone,fastening_feature,Yes
+Turbine Housing,Flange welded,Restoration need,local_feature_reconstruction_needed,Yes
+Turbine Housing,Flange welded,Verification burden,verification_complexity,Low
+Turbine Housing,Dividing wall worn,Damage mechanism,material_loss,Yes
+Turbine Housing,Dividing wall worn,Damage mechanism,surface_wear,Yes
+Turbine Housing,Dividing wall worn,Damage mechanism,crack_fracture,No
+Turbine Housing,Dividing wall worn,Damage mechanism,deformation_distortion,No
+Turbine Housing,Dividing wall worn,Damage mechanism,broken_feature,No
+Turbine Housing,Dividing wall worn,Damage mechanism,seizure_motion_impairment,No
+Turbine Housing,Dividing wall worn,Damage mechanism,dimensional_deviation,No
+Turbine Housing,Dividing wall worn,Damage mechanism,contamination_deposit,No
+Turbine Housing,Dividing wall worn,Affected zone,structural_section,Yes
+Turbine Housing,Dividing wall worn,Affected zone,flow_surface,Yes
+Turbine Housing,Dividing wall worn,Restoration need,material_build_up_needed,Yes
+Turbine Housing,Dividing wall worn,Verification burden,verification_complexity,Low
+Turbine Housing,Inside profile worn,Damage mechanism,material_loss,Yes
+Turbine Housing,Inside profile worn,Damage mechanism,surface_wear,Yes
+Turbine Housing,Inside profile worn,Damage mechanism,crack_fracture,No
+Turbine Housing,Inside profile worn,Damage mechanism,deformation_distortion,No
+Turbine Housing,Inside profile worn,Damage mechanism,broken_feature,No
+Turbine Housing,Inside profile worn,Damage mechanism,seizure_motion_impairment,No
+Turbine Housing,Inside profile worn,Damage mechanism,dimensional_deviation,No
+Turbine Housing,Inside profile worn,Damage mechanism,contamination_deposit,No
+Turbine Housing,Inside profile worn,Affected zone,flow_surface,Yes
+Turbine Housing,Inside profile worn,Restoration need,material_build_up_needed,Yes
+Turbine Housing,Inside profile worn,Verification burden,verification_complexity,Low
+Turbine Housing,Radial crack,Damage mechanism,material_loss,No
+Turbine Housing,Radial crack,Damage mechanism,surface_wear,No
+Turbine Housing,Radial crack,Damage mechanism,crack_fracture,Yes
+Turbine Housing,Radial crack,Damage mechanism,deformation_distortion,No
+Turbine Housing,Radial crack,Damage mechanism,broken_feature,No
+Turbine Housing,Radial crack,Damage mechanism,seizure_motion_impairment,No
+Turbine Housing,Radial crack,Damage mechanism,dimensional_deviation,No
+Turbine Housing,Radial crack,Damage mechanism,contamination_deposit,No
+Turbine Housing,Radial crack,Restoration need,crack_repair_needed,Yes
+Turbine Housing,Radial crack,Verification burden,verification_complexity,Medium
+Compressor Housing,Flange damage causing leak path,Damage mechanism,material_loss,Yes
+Compressor Housing,Flange damage causing leak path,Damage mechanism,surface_wear,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,crack_fracture,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,deformation_distortion,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,broken_feature,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,seizure_motion_impairment,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,dimensional_deviation,No
+Compressor Housing,Flange damage causing leak path,Damage mechanism,contamination_deposit,No
+Compressor Housing,Flange damage causing leak path,Affected zone,structural_section,Yes
+Compressor Housing,Flange damage causing leak path,Affected zone,fastening_feature,Yes
+Compressor Housing,Flange damage causing leak path,Restoration need,material_build_up_needed,Yes
+Compressor Housing,Flange damage causing leak path,Verification burden,verification_complexity,Medium
+Compressor Housing,Hole in nameplate boss,Damage mechanism,material_loss,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,surface_wear,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,crack_fracture,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,deformation_distortion,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,broken_feature,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,seizure_motion_impairment,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,dimensional_deviation,No
+Compressor Housing,Hole in nameplate boss,Damage mechanism,contamination_deposit,No
+Compressor Housing,Hole in nameplate boss,Affected zone,structural_section,Yes
+Compressor Housing,Hole in nameplate boss,Affected zone,sensing_feature,Yes
+Compressor Housing,Hole in nameplate boss,Restoration need,local_feature_reconstruction_needed,Yes
+Compressor Housing,Hole in nameplate boss,Verification burden,verification_complexity,Low
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,material_loss,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,surface_wear,No
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,crack_fracture,No
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,deformation_distortion,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,broken_feature,No
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,seizure_motion_impairment,No
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,dimensional_deviation,No
+Impeller (Compressor Wheel),Damaged or bent blades,Damage mechanism,contamination_deposit,No
+Impeller (Compressor Wheel),Damaged or bent blades,Affected zone,rotating_surface,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Affected zone,flow_surface,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Restoration need,material_build_up_needed,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Restoration need,geometry_correction_needed,Yes
+Impeller (Compressor Wheel),Damaged or bent blades,Verification burden,verification_complexity,Medium
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,material_loss,Yes
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,surface_wear,Yes
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,crack_fracture,Yes
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,deformation_distortion,No
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,broken_feature,No
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,seizure_motion_impairment,No
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,dimensional_deviation,No
+Impeller (Compressor Wheel),Scored or cracked surfaces,Damage mechanism,contamination_deposit,No
+Impeller (Compressor Wheel),Scored or cracked surfaces,Restoration need,surface_finishing_needed,Yes
+Impeller (Compressor Wheel),Scored or cracked surfaces,Restoration need,crack_repair_needed,Yes
+Impeller (Compressor Wheel),Scored or cracked surfaces,Verification burden,verification_complexity,Medium
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,material_loss,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,surface_wear,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,crack_fracture,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,deformation_distortion,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,broken_feature,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,seizure_motion_impairment,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,dimensional_deviation,Yes
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Damage mechanism,contamination_deposit,No
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Affected zone,rotating_surface,Yes
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Affected zone,flow_surface,Yes
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Restoration need,replacement_only_likely,Yes
+Impeller (Compressor Wheel),Tip height out of limits <12.24 mm limit.,Verification burden,verification_complexity,High
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,material_loss,Yes
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,surface_wear,No
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,crack_fracture,No
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,deformation_distortion,No
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,broken_feature,No
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,seizure_motion_impairment,No
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,dimensional_deviation,Yes
+Diffuser Plate,Oversize internal bore >16.622mm,Damage mechanism,contamination_deposit,No
+Diffuser Plate,Oversize internal bore >16.622mm,Affected zone,structural_section,Yes
+Diffuser Plate,Oversize internal bore >16.622mm,Affected zone,bore_seat,Yes
+Diffuser Plate,Oversize internal bore >16.622mm,Restoration need,material_build_up_needed,Yes
+Diffuser Plate,Oversize internal bore >16.622mm,Verification burden,verification_complexity,High
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,material_loss,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,surface_wear,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,crack_fracture,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,deformation_distortion,Yes
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,broken_feature,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,seizure_motion_impairment,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,dimensional_deviation,Yes
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Damage mechanism,contamination_deposit,No
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Affected zone,rotating_surface,Yes
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Restoration need,geometry_correction_needed,Yes
+Shaft & Wheel,"Uncorrectable runout <0,0127 mm",Verification burden,verification_complexity,High
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,material_loss,Yes
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,surface_wear,Yes
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,crack_fracture,No
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,deformation_distortion,No
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,broken_feature,No
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,seizure_motion_impairment,No
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,dimensional_deviation,Yes
+Shaft & Wheel,Bearing diameters worn <10.718mm,Damage mechanism,contamination_deposit,No
+Shaft & Wheel,Bearing diameters worn <10.718mm,Affected zone,rotating_surface,Yes
+Shaft & Wheel,Bearing diameters worn <10.718mm,Restoration need,material_build_up_needed,Yes
+Shaft & Wheel,Bearing diameters worn <10.718mm,Verification burden,verification_complexity,High
+Cross Shaft,Wear or scoring,Damage mechanism,material_loss,Yes
+Cross Shaft,Wear or scoring,Damage mechanism,surface_wear,Yes
+Cross Shaft,Wear or scoring,Damage mechanism,crack_fracture,No
+Cross Shaft,Wear or scoring,Damage mechanism,deformation_distortion,No
+Cross Shaft,Wear or scoring,Damage mechanism,broken_feature,No
+Cross Shaft,Wear or scoring,Damage mechanism,seizure_motion_impairment,No
+Cross Shaft,Wear or scoring,Damage mechanism,dimensional_deviation,No
+Cross Shaft,Wear or scoring,Damage mechanism,contamination_deposit,No
+Cross Shaft,Wear or scoring,Restoration need,surface_finishing_needed,Yes
+Cross Shaft,Wear or scoring,Verification burden,verification_complexity,Medium
+Yoke,Reman marks > 2,Damage mechanism,material_loss,No
+Yoke,Reman marks > 2,Damage mechanism,surface_wear,No
+Yoke,Reman marks > 2,Damage mechanism,crack_fracture,No
+Yoke,Reman marks > 2,Damage mechanism,deformation_distortion,No
+Yoke,Reman marks > 2,Damage mechanism,broken_feature,No
+Yoke,Reman marks > 2,Damage mechanism,seizure_motion_impairment,No
+Yoke,Reman marks > 2,Damage mechanism,dimensional_deviation,No
+Yoke,Reman marks > 2,Damage mechanism,contamination_deposit,No
+Yoke,Reman marks > 2,Restoration need,surface_finishing_needed,Yes
+Yoke,Reman marks > 2,Verification burden,verification_complexity,Low

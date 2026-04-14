@@ -1,0 +1,9 @@
+Step_Order,Rule_Level,Rule_ID,Technical_Fit,Functional_Recovery_Potential,Industrial_Practicality,VAT_Screening_Result,Case_Selection_Result,Execution_Logic
+1,Candidate-level,R1,Keep,Keep,Keep,Pass,,"If all three screening criteria are Keep, the candidate VAT gets Pass"
+2,Candidate-level,R2,Keep or Maybe,Keep or Maybe,Keep or Maybe,Conditional pass,,"If at least one criterion is Maybe and none are Drop, the candidate VAT gets Conditional pass"
+3,Candidate-level,R3,Drop or Keep or Maybe,Drop or Keep or Maybe,Drop or Keep or Maybe,Fail,,"If any one criterion is Drop, the candidate VAT gets Fail"
+4,Case-level,S1,,,,Pass,Carry forward,"If a candidate VAT gets Pass, carry it forward to post-VAT condition and judgment-rule evaluation"
+5,Case-level,S2,,,,Conditional pass,Carry forward conditionally,"If a candidate VAT gets Conditional pass, carry it forward to post-VAT condition and judgment-rule evaluation but flag it as conditional"
+6,Case-level,S3,,,,Fail,Reject and route out,"If a candidate VAT gets Fail, do not carry it forward; reject it from further treatment consideration"
+7,Case-level,S4,,,,,Recycle fallback for fully failed case,"If all candidate VATs for a defect case are Fail, route the defect case to Recycle"
+8,Case-level,S5,,,,,Parallel scenario generation,"If more than one candidate VAT is Pass or Conditional pass, keep all surviving VATs as separate downstream scenario rows for the same defect case"

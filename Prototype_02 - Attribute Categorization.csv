@@ -1,0 +1,21 @@
+Category,Defect Attribute,VAT Capability Name,Output 
+Technical Fit,material_loss,addresses_material_loss,Keep 
+,surface_wear,addresses_surface_wear,
+,dimensional_deviation,addresses_dimensional_deviation,
+,structural_section,suited_for_structural_section,
+,rotating_surface,suited_for_rotating_surface,
+,crack_fracture ,addresses_crack_fracture,Maybe 
+,deformation_distortion,addresses_deformation_distortion,
+,broken_feature ,addresses_broken_feature,
+,seizure_motion_impairment,addresses_seizure_motion_impairment,
+,contamination_deposit ,addresses_contamination_deposit,
+,bore_seat ,suited_for_bore_seat,
+,sensing_feature ,suited_for_sensing_feature,
+,fastening_feature ,suited_for_fastening_feature,
+,flow_surface ,suited_for_flow_surface,
+Functional Recovery Potential,material_build_up_needed,supports_material_build_up,Keep 
+,surface_finishing_needed,supports_surface_finishing,
+,geometry_correction_needed,supports_geometry_correction,
+,local_feature_reconstruction_needed (Maybe),supports_local_feature_reconstruction,Maybe 
+,crack_repair_needed (Maybe),supports_crack_repair,
+Industrial Practicality,verification_complexity (Maybe),verification_difficulty,Maybe

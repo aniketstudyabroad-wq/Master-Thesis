@@ -1,0 +1,672 @@
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_material_loss,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_surface_wear,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_crack_fracture,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_deformation_distortion,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_broken_feature,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_seizure_motion_impairment,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_dimensional_deviation,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Damage mechanism addressed,addresses_contamination_deposit,Yes
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_structural_section,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_interface_joint,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_bore_seat,Yes
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_rotating_surface,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_flow_surface,Yes
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_fastening_feature,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Affected zone suitability,suited_for_sensing_feature,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Restoration mode supported,supports_surface_finishing,Yes
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Restoration mode supported,supports_material_build_up,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Restoration mode supported,supports_geometry_correction,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Restoration mode supported,supports_crack_repair,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Restoration mode supported,supports_local_feature_reconstruction,No
+"Cleaning (Mechanical, Chemical, & Ultrasonic)",Process burden,verification_difficulty,Low
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_material_loss,No
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_surface_wear,Yes
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_crack_fracture,No
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_deformation_distortion,Yes
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_broken_feature,No
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_dimensional_deviation,No
+Grinding / Surfacing / Lapping,Damage mechanism addressed,addresses_contamination_deposit,No
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_structural_section,Yes
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_interface_joint,Yes
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_bore_seat,No
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_rotating_surface,Yes
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_flow_surface,No
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_fastening_feature,No
+Grinding / Surfacing / Lapping,Affected zone suitability,suited_for_sensing_feature,No
+Grinding / Surfacing / Lapping,Restoration mode supported,supports_surface_finishing,Yes
+Grinding / Surfacing / Lapping,Restoration mode supported,supports_material_build_up,No
+Grinding / Surfacing / Lapping,Restoration mode supported,supports_geometry_correction,Yes
+Grinding / Surfacing / Lapping,Restoration mode supported,supports_crack_repair,No
+Grinding / Surfacing / Lapping,Restoration mode supported,supports_local_feature_reconstruction,No
+Grinding / Surfacing / Lapping,Process burden,verification_difficulty,High
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_material_loss,Yes
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_surface_wear,Yes
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_crack_fracture,Yes
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_deformation_distortion,No
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_broken_feature,Yes
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Laser Cladding / Additive Manufacturing,Damage mechanism addressed,addresses_contamination_deposit,No
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_structural_section,No
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_interface_joint,No
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_bore_seat,Yes
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_rotating_surface,Yes
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_flow_surface,No
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_fastening_feature,No
+Laser Cladding / Additive Manufacturing,Affected zone suitability,suited_for_sensing_feature,No
+Laser Cladding / Additive Manufacturing,Restoration mode supported,supports_surface_finishing,No
+Laser Cladding / Additive Manufacturing,Restoration mode supported,supports_material_build_up,No
+Laser Cladding / Additive Manufacturing,Restoration mode supported,supports_geometry_correction,No
+Laser Cladding / Additive Manufacturing,Restoration mode supported,supports_crack_repair,No
+Laser Cladding / Additive Manufacturing,Restoration mode supported,supports_local_feature_reconstruction,No
+Laser Cladding / Additive Manufacturing,Process burden,verification_difficulty,High
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_material_loss,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_surface_wear,Yes
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_crack_fracture,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_deformation_distortion,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_broken_feature,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_dimensional_deviation,No
+Abrasive Flow Machining (AFM),Damage mechanism addressed,addresses_contamination_deposit,No
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_structural_section,No
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_interface_joint,No
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_bore_seat,Yes
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_rotating_surface,No
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_flow_surface,Yes
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_fastening_feature,No
+Abrasive Flow Machining (AFM),Affected zone suitability,suited_for_sensing_feature,No
+Abrasive Flow Machining (AFM),Restoration mode supported,supports_surface_finishing,Yes
+Abrasive Flow Machining (AFM),Restoration mode supported,supports_material_build_up,No
+Abrasive Flow Machining (AFM),Restoration mode supported,supports_geometry_correction,No
+Abrasive Flow Machining (AFM),Restoration mode supported,supports_crack_repair,No
+Abrasive Flow Machining (AFM),Restoration mode supported,supports_local_feature_reconstruction,No
+Abrasive Flow Machining (AFM),Process burden,verification_difficulty,High
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_material_loss,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_surface_wear,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_crack_fracture,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_deformation_distortion,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_broken_feature,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_dimensional_deviation,No
+VNT / VGT Calibration & Actuator Service,Damage mechanism addressed,addresses_contamination_deposit,Yes
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_structural_section,No
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_interface_joint,No
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_bore_seat,Yes
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_rotating_surface,No
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_flow_surface,Yes
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_fastening_feature,No
+VNT / VGT Calibration & Actuator Service,Affected zone suitability,suited_for_sensing_feature,No
+VNT / VGT Calibration & Actuator Service,Restoration mode supported,supports_surface_finishing,No
+VNT / VGT Calibration & Actuator Service,Restoration mode supported,supports_material_build_up,No
+VNT / VGT Calibration & Actuator Service,Restoration mode supported,supports_geometry_correction,No
+VNT / VGT Calibration & Actuator Service,Restoration mode supported,supports_crack_repair,No
+VNT / VGT Calibration & Actuator Service,Restoration mode supported,supports_local_feature_reconstruction,No
+VNT / VGT Calibration & Actuator Service,Process burden,verification_difficulty,Medium
+Dynamic Balancing,Damage mechanism addressed,addresses_material_loss,No
+Dynamic Balancing,Damage mechanism addressed,addresses_surface_wear,No
+Dynamic Balancing,Damage mechanism addressed,addresses_crack_fracture,No
+Dynamic Balancing,Damage mechanism addressed,addresses_deformation_distortion,No
+Dynamic Balancing,Damage mechanism addressed,addresses_broken_feature,No
+Dynamic Balancing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Dynamic Balancing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Dynamic Balancing,Damage mechanism addressed,addresses_contamination_deposit,No
+Dynamic Balancing,Affected zone suitability,suited_for_structural_section,No
+Dynamic Balancing,Affected zone suitability,suited_for_interface_joint,No
+Dynamic Balancing,Affected zone suitability,suited_for_bore_seat,No
+Dynamic Balancing,Affected zone suitability,suited_for_rotating_surface,No
+Dynamic Balancing,Affected zone suitability,suited_for_flow_surface,No
+Dynamic Balancing,Affected zone suitability,suited_for_fastening_feature,No
+Dynamic Balancing,Affected zone suitability,suited_for_sensing_feature,No
+Dynamic Balancing,Restoration mode supported,supports_surface_finishing,No
+Dynamic Balancing,Restoration mode supported,supports_material_build_up,No
+Dynamic Balancing,Restoration mode supported,supports_geometry_correction,No
+Dynamic Balancing,Restoration mode supported,supports_crack_repair,No
+Dynamic Balancing,Restoration mode supported,supports_local_feature_reconstruction,No
+Dynamic Balancing,Process burden,verification_difficulty,Medium
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_material_loss,Yes
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_surface_wear,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_crack_fracture,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_deformation_distortion,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_broken_feature,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_dimensional_deviation,No
+Thermal & Protective Coatings,Damage mechanism addressed,addresses_contamination_deposit,Yes
+Thermal & Protective Coatings,Affected zone suitability,suited_for_structural_section,Yes
+Thermal & Protective Coatings,Affected zone suitability,suited_for_interface_joint,No
+Thermal & Protective Coatings,Affected zone suitability,suited_for_bore_seat,No
+Thermal & Protective Coatings,Affected zone suitability,suited_for_rotating_surface,Yes
+Thermal & Protective Coatings,Affected zone suitability,suited_for_flow_surface,No
+Thermal & Protective Coatings,Affected zone suitability,suited_for_fastening_feature,No
+Thermal & Protective Coatings,Affected zone suitability,suited_for_sensing_feature,No
+Thermal & Protective Coatings,Restoration mode supported,supports_surface_finishing,No
+Thermal & Protective Coatings,Restoration mode supported,supports_material_build_up,No
+Thermal & Protective Coatings,Restoration mode supported,supports_geometry_correction,No
+Thermal & Protective Coatings,Restoration mode supported,supports_crack_repair,No
+Thermal & Protective Coatings,Restoration mode supported,supports_local_feature_reconstruction,No
+Thermal & Protective Coatings,Process burden,verification_difficulty,Low
+Honing,Damage mechanism addressed,addresses_material_loss,No
+Honing,Damage mechanism addressed,addresses_surface_wear,Yes
+Honing,Damage mechanism addressed,addresses_crack_fracture,No
+Honing,Damage mechanism addressed,addresses_deformation_distortion,No
+Honing,Damage mechanism addressed,addresses_broken_feature,No
+Honing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Honing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Honing,Damage mechanism addressed,addresses_contamination_deposit,No
+Honing,Affected zone suitability,suited_for_structural_section,No
+Honing,Affected zone suitability,suited_for_interface_joint,No
+Honing,Affected zone suitability,suited_for_bore_seat,Yes
+Honing,Affected zone suitability,suited_for_rotating_surface,Yes
+Honing,Affected zone suitability,suited_for_flow_surface,No
+Honing,Affected zone suitability,suited_for_fastening_feature,No
+Honing,Affected zone suitability,suited_for_sensing_feature,No
+Honing,Restoration mode supported,supports_surface_finishing,Yes
+Honing,Restoration mode supported,supports_material_build_up,No
+Honing,Restoration mode supported,supports_geometry_correction,No
+Honing,Restoration mode supported,supports_crack_repair,No
+Honing,Restoration mode supported,supports_local_feature_reconstruction,No
+Honing,Process burden,verification_difficulty,Low
+Straightening,Damage mechanism addressed,addresses_material_loss,No
+Straightening,Damage mechanism addressed,addresses_surface_wear,No
+Straightening,Damage mechanism addressed,addresses_crack_fracture,No
+Straightening,Damage mechanism addressed,addresses_deformation_distortion,Yes
+Straightening,Damage mechanism addressed,addresses_broken_feature,No
+Straightening,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Straightening,Damage mechanism addressed,addresses_dimensional_deviation,No
+Straightening,Damage mechanism addressed,addresses_contamination_deposit,No
+Straightening,Affected zone suitability,suited_for_structural_section,No
+Straightening,Affected zone suitability,suited_for_interface_joint,No
+Straightening,Affected zone suitability,suited_for_bore_seat,No
+Straightening,Affected zone suitability,suited_for_rotating_surface,No
+Straightening,Affected zone suitability,suited_for_flow_surface,No
+Straightening,Affected zone suitability,suited_for_fastening_feature,No
+Straightening,Affected zone suitability,suited_for_sensing_feature,No
+Straightening,Restoration mode supported,supports_surface_finishing,No
+Straightening,Restoration mode supported,supports_material_build_up,No
+Straightening,Restoration mode supported,supports_geometry_correction,Yes
+Straightening,Restoration mode supported,supports_crack_repair,No
+Straightening,Restoration mode supported,supports_local_feature_reconstruction,No
+Straightening,Process burden,verification_difficulty,Low
+Cold Spraying,Damage mechanism addressed,addresses_material_loss,Yes
+Cold Spraying,Damage mechanism addressed,addresses_surface_wear,Yes
+Cold Spraying,Damage mechanism addressed,addresses_crack_fracture,Yes
+Cold Spraying,Damage mechanism addressed,addresses_deformation_distortion,No
+Cold Spraying,Damage mechanism addressed,addresses_broken_feature,No
+Cold Spraying,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Cold Spraying,Damage mechanism addressed,addresses_dimensional_deviation,No
+Cold Spraying,Damage mechanism addressed,addresses_contamination_deposit,No
+Cold Spraying,Affected zone suitability,suited_for_structural_section,No
+Cold Spraying,Affected zone suitability,suited_for_interface_joint,No
+Cold Spraying,Affected zone suitability,suited_for_bore_seat,No
+Cold Spraying,Affected zone suitability,suited_for_rotating_surface,No
+Cold Spraying,Affected zone suitability,suited_for_flow_surface,No
+Cold Spraying,Affected zone suitability,suited_for_fastening_feature,No
+Cold Spraying,Affected zone suitability,suited_for_sensing_feature,No
+Cold Spraying,Restoration mode supported,supports_surface_finishing,No
+Cold Spraying,Restoration mode supported,supports_material_build_up,No
+Cold Spraying,Restoration mode supported,supports_geometry_correction,No
+Cold Spraying,Restoration mode supported,supports_crack_repair,No
+Cold Spraying,Restoration mode supported,supports_local_feature_reconstruction,No
+Cold Spraying,Process burden,verification_difficulty,High
+Hard Chrome Plating,Damage mechanism addressed,addresses_material_loss,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_surface_wear,Yes
+Hard Chrome Plating,Damage mechanism addressed,addresses_crack_fracture,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_deformation_distortion,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_broken_feature,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_dimensional_deviation,No
+Hard Chrome Plating,Damage mechanism addressed,addresses_contamination_deposit,No
+Hard Chrome Plating,Affected zone suitability,suited_for_structural_section,No
+Hard Chrome Plating,Affected zone suitability,suited_for_interface_joint,No
+Hard Chrome Plating,Affected zone suitability,suited_for_bore_seat,No
+Hard Chrome Plating,Affected zone suitability,suited_for_rotating_surface,Yes
+Hard Chrome Plating,Affected zone suitability,suited_for_flow_surface,No
+Hard Chrome Plating,Affected zone suitability,suited_for_fastening_feature,No
+Hard Chrome Plating,Affected zone suitability,suited_for_sensing_feature,No
+Hard Chrome Plating,Restoration mode supported,supports_surface_finishing,No
+Hard Chrome Plating,Restoration mode supported,supports_material_build_up,No
+Hard Chrome Plating,Restoration mode supported,supports_geometry_correction,No
+Hard Chrome Plating,Restoration mode supported,supports_crack_repair,No
+Hard Chrome Plating,Restoration mode supported,supports_local_feature_reconstruction,No
+Hard Chrome Plating,Process burden,verification_difficulty,Medium
+Metal Stitching,Damage mechanism addressed,addresses_material_loss,No
+Metal Stitching,Damage mechanism addressed,addresses_surface_wear,No
+Metal Stitching,Damage mechanism addressed,addresses_crack_fracture,Yes
+Metal Stitching,Damage mechanism addressed,addresses_deformation_distortion,No
+Metal Stitching,Damage mechanism addressed,addresses_broken_feature,Yes
+Metal Stitching,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Metal Stitching,Damage mechanism addressed,addresses_dimensional_deviation,No
+Metal Stitching,Damage mechanism addressed,addresses_contamination_deposit,No
+Metal Stitching,Affected zone suitability,suited_for_structural_section,Yes
+Metal Stitching,Affected zone suitability,suited_for_interface_joint,No
+Metal Stitching,Affected zone suitability,suited_for_bore_seat,No
+Metal Stitching,Affected zone suitability,suited_for_rotating_surface,No
+Metal Stitching,Affected zone suitability,suited_for_flow_surface,No
+Metal Stitching,Affected zone suitability,suited_for_fastening_feature,No
+Metal Stitching,Affected zone suitability,suited_for_sensing_feature,No
+Metal Stitching,Restoration mode supported,supports_surface_finishing,No
+Metal Stitching,Restoration mode supported,supports_material_build_up,No
+Metal Stitching,Restoration mode supported,supports_geometry_correction,No
+Metal Stitching,Restoration mode supported,supports_crack_repair,No
+Metal Stitching,Restoration mode supported,supports_local_feature_reconstruction,No
+Metal Stitching,Process burden,verification_difficulty,Low
+Crankshaft Annealing,Damage mechanism addressed,addresses_material_loss,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_surface_wear,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_crack_fracture,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_deformation_distortion,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_broken_feature,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Crankshaft Annealing,Damage mechanism addressed,addresses_contamination_deposit,No
+Crankshaft Annealing,Affected zone suitability,suited_for_structural_section,No
+Crankshaft Annealing,Affected zone suitability,suited_for_interface_joint,No
+Crankshaft Annealing,Affected zone suitability,suited_for_bore_seat,No
+Crankshaft Annealing,Affected zone suitability,suited_for_rotating_surface,Yes
+Crankshaft Annealing,Affected zone suitability,suited_for_flow_surface,No
+Crankshaft Annealing,Affected zone suitability,suited_for_fastening_feature,No
+Crankshaft Annealing,Affected zone suitability,suited_for_sensing_feature,No
+Crankshaft Annealing,Restoration mode supported,supports_surface_finishing,No
+Crankshaft Annealing,Restoration mode supported,supports_material_build_up,No
+Crankshaft Annealing,Restoration mode supported,supports_geometry_correction,No
+Crankshaft Annealing,Restoration mode supported,supports_crack_repair,No
+Crankshaft Annealing,Restoration mode supported,supports_local_feature_reconstruction,No
+Crankshaft Annealing,Process burden,verification_difficulty,Medium
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_material_loss,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_surface_wear,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_crack_fracture,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_deformation_distortion,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_broken_feature,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_dimensional_deviation,No
+Flame / Hypersonic Spraying,Damage mechanism addressed,addresses_contamination_deposit,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_structural_section,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_interface_joint,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_bore_seat,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_rotating_surface,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_flow_surface,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_fastening_feature,No
+Flame / Hypersonic Spraying,Affected zone suitability,suited_for_sensing_feature,No
+Flame / Hypersonic Spraying,Restoration mode supported,supports_surface_finishing,No
+Flame / Hypersonic Spraying,Restoration mode supported,supports_material_build_up,No
+Flame / Hypersonic Spraying,Restoration mode supported,supports_geometry_correction,No
+Flame / Hypersonic Spraying,Restoration mode supported,supports_crack_repair,No
+Flame / Hypersonic Spraying,Restoration mode supported,supports_local_feature_reconstruction,No
+Flame / Hypersonic Spraying,Process burden,verification_difficulty,Medium
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_material_loss,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_surface_wear,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_crack_fracture,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_deformation_distortion,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_broken_feature,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_dimensional_deviation,No
+Battery Repair & Refurbishment,Damage mechanism addressed,addresses_contamination_deposit,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_structural_section,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_interface_joint,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_bore_seat,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_rotating_surface,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_flow_surface,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_fastening_feature,No
+Battery Repair & Refurbishment,Affected zone suitability,suited_for_sensing_feature,No
+Battery Repair & Refurbishment,Restoration mode supported,supports_surface_finishing,No
+Battery Repair & Refurbishment,Restoration mode supported,supports_material_build_up,No
+Battery Repair & Refurbishment,Restoration mode supported,supports_geometry_correction,No
+Battery Repair & Refurbishment,Restoration mode supported,supports_crack_repair,No
+Battery Repair & Refurbishment,Restoration mode supported,supports_local_feature_reconstruction,No
+Battery Repair & Refurbishment,Process burden,verification_difficulty,Medium
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_material_loss,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_surface_wear,Yes
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_crack_fracture,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_deformation_distortion,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_broken_feature,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_dimensional_deviation,No
+Repair & Refurbishment (General),Damage mechanism addressed,addresses_contamination_deposit,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_structural_section,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_interface_joint,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_bore_seat,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_rotating_surface,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_flow_surface,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_fastening_feature,No
+Repair & Refurbishment (General),Affected zone suitability,suited_for_sensing_feature,No
+Repair & Refurbishment (General),Restoration mode supported,supports_surface_finishing,No
+Repair & Refurbishment (General),Restoration mode supported,supports_material_build_up,No
+Repair & Refurbishment (General),Restoration mode supported,supports_geometry_correction,No
+Repair & Refurbishment (General),Restoration mode supported,supports_crack_repair,No
+Repair & Refurbishment (General),Restoration mode supported,supports_local_feature_reconstruction,No
+Repair & Refurbishment (General),Process burden,verification_difficulty,Medium
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_material_loss,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_surface_wear,Yes
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_crack_fracture,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_deformation_distortion,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_broken_feature,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_dimensional_deviation,No
+Mechanical Signature Analysis,Damage mechanism addressed,addresses_contamination_deposit,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_structural_section,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_interface_joint,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_bore_seat,Yes
+Mechanical Signature Analysis,Affected zone suitability,suited_for_rotating_surface,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_flow_surface,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_fastening_feature,No
+Mechanical Signature Analysis,Affected zone suitability,suited_for_sensing_feature,Yes
+Mechanical Signature Analysis,Restoration mode supported,supports_surface_finishing,No
+Mechanical Signature Analysis,Restoration mode supported,supports_material_build_up,No
+Mechanical Signature Analysis,Restoration mode supported,supports_geometry_correction,No
+Mechanical Signature Analysis,Restoration mode supported,supports_crack_repair,No
+Mechanical Signature Analysis,Restoration mode supported,supports_local_feature_reconstruction,No
+Mechanical Signature Analysis,Process burden,verification_difficulty,Medium
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_material_loss,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_surface_wear,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_crack_fracture,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_deformation_distortion,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_broken_feature,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_dimensional_deviation,No
+Oil Squeeze-film Damper Bearings,Damage mechanism addressed,addresses_contamination_deposit,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_structural_section,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_interface_joint,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_bore_seat,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_rotating_surface,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_flow_surface,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_fastening_feature,No
+Oil Squeeze-film Damper Bearings,Affected zone suitability,suited_for_sensing_feature,No
+Oil Squeeze-film Damper Bearings,Restoration mode supported,supports_surface_finishing,No
+Oil Squeeze-film Damper Bearings,Restoration mode supported,supports_material_build_up,No
+Oil Squeeze-film Damper Bearings,Restoration mode supported,supports_geometry_correction,No
+Oil Squeeze-film Damper Bearings,Restoration mode supported,supports_crack_repair,No
+Oil Squeeze-film Damper Bearings,Restoration mode supported,supports_local_feature_reconstruction,No
+Oil Squeeze-film Damper Bearings,Process burden,verification_difficulty,Medium
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_material_loss,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_surface_wear,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_crack_fracture,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_deformation_distortion,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_broken_feature,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_dimensional_deviation,No
+Molecular Adsorber Coating (MAC),Damage mechanism addressed,addresses_contamination_deposit,Yes
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_structural_section,No
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_interface_joint,No
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_bore_seat,Yes
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_rotating_surface,No
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_flow_surface,No
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_fastening_feature,No
+Molecular Adsorber Coating (MAC),Affected zone suitability,suited_for_sensing_feature,No
+Molecular Adsorber Coating (MAC),Restoration mode supported,supports_surface_finishing,Yes
+Molecular Adsorber Coating (MAC),Restoration mode supported,supports_material_build_up,No
+Molecular Adsorber Coating (MAC),Restoration mode supported,supports_geometry_correction,No
+Molecular Adsorber Coating (MAC),Restoration mode supported,supports_crack_repair,No
+Molecular Adsorber Coating (MAC),Restoration mode supported,supports_local_feature_reconstruction,No
+Molecular Adsorber Coating (MAC),Process burden,verification_difficulty,Medium
+Piezoelectric Actuators,Damage mechanism addressed,addresses_material_loss,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_surface_wear,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_crack_fracture,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_deformation_distortion,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_broken_feature,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_dimensional_deviation,No
+Piezoelectric Actuators,Damage mechanism addressed,addresses_contamination_deposit,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_structural_section,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_interface_joint,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_bore_seat,Yes
+Piezoelectric Actuators,Affected zone suitability,suited_for_rotating_surface,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_flow_surface,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_fastening_feature,No
+Piezoelectric Actuators,Affected zone suitability,suited_for_sensing_feature,No
+Piezoelectric Actuators,Restoration mode supported,supports_surface_finishing,No
+Piezoelectric Actuators,Restoration mode supported,supports_material_build_up,No
+Piezoelectric Actuators,Restoration mode supported,supports_geometry_correction,No
+Piezoelectric Actuators,Restoration mode supported,supports_crack_repair,No
+Piezoelectric Actuators,Restoration mode supported,supports_local_feature_reconstruction,No
+Piezoelectric Actuators,Process burden,verification_difficulty,Medium
+Friction Welding,Damage mechanism addressed,addresses_material_loss,No
+Friction Welding,Damage mechanism addressed,addresses_surface_wear,No
+Friction Welding,Damage mechanism addressed,addresses_crack_fracture,No
+Friction Welding,Damage mechanism addressed,addresses_deformation_distortion,No
+Friction Welding,Damage mechanism addressed,addresses_broken_feature,No
+Friction Welding,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Friction Welding,Damage mechanism addressed,addresses_dimensional_deviation,No
+Friction Welding,Damage mechanism addressed,addresses_contamination_deposit,No
+Friction Welding,Affected zone suitability,suited_for_structural_section,No
+Friction Welding,Affected zone suitability,suited_for_interface_joint,No
+Friction Welding,Affected zone suitability,suited_for_bore_seat,No
+Friction Welding,Affected zone suitability,suited_for_rotating_surface,Yes
+Friction Welding,Affected zone suitability,suited_for_flow_surface,No
+Friction Welding,Affected zone suitability,suited_for_fastening_feature,No
+Friction Welding,Affected zone suitability,suited_for_sensing_feature,No
+Friction Welding,Restoration mode supported,supports_surface_finishing,No
+Friction Welding,Restoration mode supported,supports_material_build_up,No
+Friction Welding,Restoration mode supported,supports_geometry_correction,No
+Friction Welding,Restoration mode supported,supports_crack_repair,No
+Friction Welding,Restoration mode supported,supports_local_feature_reconstruction,No
+Friction Welding,Process burden,verification_difficulty,Medium
+Submerged Arc Welding,Damage mechanism addressed,addresses_material_loss,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_surface_wear,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_crack_fracture,Yes
+Submerged Arc Welding,Damage mechanism addressed,addresses_deformation_distortion,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_broken_feature,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_dimensional_deviation,No
+Submerged Arc Welding,Damage mechanism addressed,addresses_contamination_deposit,No
+Submerged Arc Welding,Affected zone suitability,suited_for_structural_section,No
+Submerged Arc Welding,Affected zone suitability,suited_for_interface_joint,No
+Submerged Arc Welding,Affected zone suitability,suited_for_bore_seat,No
+Submerged Arc Welding,Affected zone suitability,suited_for_rotating_surface,No
+Submerged Arc Welding,Affected zone suitability,suited_for_flow_surface,No
+Submerged Arc Welding,Affected zone suitability,suited_for_fastening_feature,No
+Submerged Arc Welding,Affected zone suitability,suited_for_sensing_feature,No
+Submerged Arc Welding,Restoration mode supported,supports_surface_finishing,No
+Submerged Arc Welding,Restoration mode supported,supports_material_build_up,No
+Submerged Arc Welding,Restoration mode supported,supports_geometry_correction,No
+Submerged Arc Welding,Restoration mode supported,supports_crack_repair,No
+Submerged Arc Welding,Restoration mode supported,supports_local_feature_reconstruction,No
+Submerged Arc Welding,Process burden,verification_difficulty,Medium
+Arranging Direct Reuse,Damage mechanism addressed,addresses_material_loss,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_surface_wear,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_crack_fracture,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_deformation_distortion,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_broken_feature,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_dimensional_deviation,No
+Arranging Direct Reuse,Damage mechanism addressed,addresses_contamination_deposit,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_structural_section,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_interface_joint,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_bore_seat,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_rotating_surface,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_flow_surface,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_fastening_feature,No
+Arranging Direct Reuse,Affected zone suitability,suited_for_sensing_feature,No
+Arranging Direct Reuse,Restoration mode supported,supports_surface_finishing,No
+Arranging Direct Reuse,Restoration mode supported,supports_material_build_up,No
+Arranging Direct Reuse,Restoration mode supported,supports_geometry_correction,No
+Arranging Direct Reuse,Restoration mode supported,supports_crack_repair,No
+Arranging Direct Reuse,Restoration mode supported,supports_local_feature_reconstruction,No
+Arranging Direct Reuse,Process burden,verification_difficulty,Medium
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_material_loss,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_surface_wear,Yes
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_crack_fracture,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_deformation_distortion,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_broken_feature,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Vibratory / Mass Finishing,Damage mechanism addressed,addresses_contamination_deposit,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_structural_section,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_interface_joint,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_bore_seat,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_rotating_surface,Yes
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_flow_surface,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_fastening_feature,No
+Vibratory / Mass Finishing,Affected zone suitability,suited_for_sensing_feature,No
+Vibratory / Mass Finishing,Restoration mode supported,supports_surface_finishing,Yes
+Vibratory / Mass Finishing,Restoration mode supported,supports_material_build_up,No
+Vibratory / Mass Finishing,Restoration mode supported,supports_geometry_correction,No
+Vibratory / Mass Finishing,Restoration mode supported,supports_crack_repair,No
+Vibratory / Mass Finishing,Restoration mode supported,supports_local_feature_reconstruction,No
+Vibratory / Mass Finishing,Process burden,verification_difficulty,Low
+Polishing,Damage mechanism addressed,addresses_material_loss,No
+Polishing,Damage mechanism addressed,addresses_surface_wear,No
+Polishing,Damage mechanism addressed,addresses_crack_fracture,No
+Polishing,Damage mechanism addressed,addresses_deformation_distortion,No
+Polishing,Damage mechanism addressed,addresses_broken_feature,No
+Polishing,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Polishing,Damage mechanism addressed,addresses_dimensional_deviation,No
+Polishing,Damage mechanism addressed,addresses_contamination_deposit,No
+Polishing,Affected zone suitability,suited_for_structural_section,No
+Polishing,Affected zone suitability,suited_for_interface_joint,No
+Polishing,Affected zone suitability,suited_for_bore_seat,No
+Polishing,Affected zone suitability,suited_for_rotating_surface,Yes
+Polishing,Affected zone suitability,suited_for_flow_surface,No
+Polishing,Affected zone suitability,suited_for_fastening_feature,No
+Polishing,Affected zone suitability,suited_for_sensing_feature,No
+Polishing,Restoration mode supported,supports_surface_finishing,No
+Polishing,Restoration mode supported,supports_material_build_up,No
+Polishing,Restoration mode supported,supports_geometry_correction,No
+Polishing,Restoration mode supported,supports_crack_repair,No
+Polishing,Restoration mode supported,supports_local_feature_reconstruction,No
+Polishing,Process burden,verification_difficulty,Low
+Bushing (Salvage),Damage mechanism addressed,addresses_material_loss,No
+Bushing (Salvage),Damage mechanism addressed,addresses_surface_wear,Yes
+Bushing (Salvage),Damage mechanism addressed,addresses_crack_fracture,No
+Bushing (Salvage),Damage mechanism addressed,addresses_deformation_distortion,No
+Bushing (Salvage),Damage mechanism addressed,addresses_broken_feature,No
+Bushing (Salvage),Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Bushing (Salvage),Damage mechanism addressed,addresses_dimensional_deviation,No
+Bushing (Salvage),Damage mechanism addressed,addresses_contamination_deposit,No
+Bushing (Salvage),Affected zone suitability,suited_for_structural_section,Yes
+Bushing (Salvage),Affected zone suitability,suited_for_interface_joint,No
+Bushing (Salvage),Affected zone suitability,suited_for_bore_seat,Yes
+Bushing (Salvage),Affected zone suitability,suited_for_rotating_surface,Yes
+Bushing (Salvage),Affected zone suitability,suited_for_flow_surface,No
+Bushing (Salvage),Affected zone suitability,suited_for_fastening_feature,No
+Bushing (Salvage),Affected zone suitability,suited_for_sensing_feature,No
+Bushing (Salvage),Restoration mode supported,supports_surface_finishing,No
+Bushing (Salvage),Restoration mode supported,supports_material_build_up,No
+Bushing (Salvage),Restoration mode supported,supports_geometry_correction,No
+Bushing (Salvage),Restoration mode supported,supports_crack_repair,No
+Bushing (Salvage),Restoration mode supported,supports_local_feature_reconstruction,No
+Bushing (Salvage),Process burden,verification_difficulty,Medium
+Port & Polish,Damage mechanism addressed,addresses_material_loss,No
+Port & Polish,Damage mechanism addressed,addresses_surface_wear,No
+Port & Polish,Damage mechanism addressed,addresses_crack_fracture,No
+Port & Polish,Damage mechanism addressed,addresses_deformation_distortion,No
+Port & Polish,Damage mechanism addressed,addresses_broken_feature,No
+Port & Polish,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Port & Polish,Damage mechanism addressed,addresses_dimensional_deviation,No
+Port & Polish,Damage mechanism addressed,addresses_contamination_deposit,No
+Port & Polish,Affected zone suitability,suited_for_structural_section,Yes
+Port & Polish,Affected zone suitability,suited_for_interface_joint,No
+Port & Polish,Affected zone suitability,suited_for_bore_seat,Yes
+Port & Polish,Affected zone suitability,suited_for_rotating_surface,No
+Port & Polish,Affected zone suitability,suited_for_flow_surface,Yes
+Port & Polish,Affected zone suitability,suited_for_fastening_feature,No
+Port & Polish,Affected zone suitability,suited_for_sensing_feature,No
+Port & Polish,Restoration mode supported,supports_surface_finishing,No
+Port & Polish,Restoration mode supported,supports_material_build_up,No
+Port & Polish,Restoration mode supported,supports_geometry_correction,No
+Port & Polish,Restoration mode supported,supports_crack_repair,No
+Port & Polish,Restoration mode supported,supports_local_feature_reconstruction,No
+Port & Polish,Process burden,verification_difficulty,Medium
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_material_loss,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_surface_wear,Yes
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_crack_fracture,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_deformation_distortion,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_broken_feature,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_dimensional_deviation,No
+Gas-dynamic Spraying,Damage mechanism addressed,addresses_contamination_deposit,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_structural_section,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_interface_joint,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_bore_seat,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_rotating_surface,Yes
+Gas-dynamic Spraying,Affected zone suitability,suited_for_flow_surface,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_fastening_feature,No
+Gas-dynamic Spraying,Affected zone suitability,suited_for_sensing_feature,No
+Gas-dynamic Spraying,Restoration mode supported,supports_surface_finishing,No
+Gas-dynamic Spraying,Restoration mode supported,supports_material_build_up,No
+Gas-dynamic Spraying,Restoration mode supported,supports_geometry_correction,No
+Gas-dynamic Spraying,Restoration mode supported,supports_crack_repair,No
+Gas-dynamic Spraying,Restoration mode supported,supports_local_feature_reconstruction,No
+Gas-dynamic Spraying,Process burden,verification_difficulty,Medium
+Internal IR Heating,Damage mechanism addressed,addresses_material_loss,No
+Internal IR Heating,Damage mechanism addressed,addresses_surface_wear,No
+Internal IR Heating,Damage mechanism addressed,addresses_crack_fracture,No
+Internal IR Heating,Damage mechanism addressed,addresses_deformation_distortion,No
+Internal IR Heating,Damage mechanism addressed,addresses_broken_feature,No
+Internal IR Heating,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Internal IR Heating,Damage mechanism addressed,addresses_dimensional_deviation,No
+Internal IR Heating,Damage mechanism addressed,addresses_contamination_deposit,No
+Internal IR Heating,Affected zone suitability,suited_for_structural_section,No
+Internal IR Heating,Affected zone suitability,suited_for_interface_joint,No
+Internal IR Heating,Affected zone suitability,suited_for_bore_seat,Yes
+Internal IR Heating,Affected zone suitability,suited_for_rotating_surface,No
+Internal IR Heating,Affected zone suitability,suited_for_flow_surface,No
+Internal IR Heating,Affected zone suitability,suited_for_fastening_feature,No
+Internal IR Heating,Affected zone suitability,suited_for_sensing_feature,No
+Internal IR Heating,Restoration mode supported,supports_surface_finishing,No
+Internal IR Heating,Restoration mode supported,supports_material_build_up,No
+Internal IR Heating,Restoration mode supported,supports_geometry_correction,No
+Internal IR Heating,Restoration mode supported,supports_crack_repair,No
+Internal IR Heating,Restoration mode supported,supports_local_feature_reconstruction,No
+Internal IR Heating,Process burden,verification_difficulty,Medium
+Melamine Foam Lining,Damage mechanism addressed,addresses_material_loss,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_surface_wear,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_crack_fracture,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_deformation_distortion,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_broken_feature,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_dimensional_deviation,No
+Melamine Foam Lining,Damage mechanism addressed,addresses_contamination_deposit,No
+Melamine Foam Lining,Affected zone suitability,suited_for_structural_section,No
+Melamine Foam Lining,Affected zone suitability,suited_for_interface_joint,No
+Melamine Foam Lining,Affected zone suitability,suited_for_bore_seat,No
+Melamine Foam Lining,Affected zone suitability,suited_for_rotating_surface,No
+Melamine Foam Lining,Affected zone suitability,suited_for_flow_surface,No
+Melamine Foam Lining,Affected zone suitability,suited_for_fastening_feature,No
+Melamine Foam Lining,Affected zone suitability,suited_for_sensing_feature,No
+Melamine Foam Lining,Restoration mode supported,supports_surface_finishing,No
+Melamine Foam Lining,Restoration mode supported,supports_material_build_up,No
+Melamine Foam Lining,Restoration mode supported,supports_geometry_correction,No
+Melamine Foam Lining,Restoration mode supported,supports_crack_repair,No
+Melamine Foam Lining,Restoration mode supported,supports_local_feature_reconstruction,No
+Melamine Foam Lining,Process burden,verification_difficulty,Medium
+Acoustic Blankets,Damage mechanism addressed,addresses_material_loss,No
+Acoustic Blankets,Damage mechanism addressed,addresses_surface_wear,No
+Acoustic Blankets,Damage mechanism addressed,addresses_crack_fracture,No
+Acoustic Blankets,Damage mechanism addressed,addresses_deformation_distortion,No
+Acoustic Blankets,Damage mechanism addressed,addresses_broken_feature,No
+Acoustic Blankets,Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Acoustic Blankets,Damage mechanism addressed,addresses_dimensional_deviation,No
+Acoustic Blankets,Damage mechanism addressed,addresses_contamination_deposit,No
+Acoustic Blankets,Affected zone suitability,suited_for_structural_section,No
+Acoustic Blankets,Affected zone suitability,suited_for_interface_joint,No
+Acoustic Blankets,Affected zone suitability,suited_for_bore_seat,No
+Acoustic Blankets,Affected zone suitability,suited_for_rotating_surface,No
+Acoustic Blankets,Affected zone suitability,suited_for_flow_surface,No
+Acoustic Blankets,Affected zone suitability,suited_for_fastening_feature,No
+Acoustic Blankets,Affected zone suitability,suited_for_sensing_feature,No
+Acoustic Blankets,Restoration mode supported,supports_surface_finishing,No
+Acoustic Blankets,Restoration mode supported,supports_material_build_up,No
+Acoustic Blankets,Restoration mode supported,supports_geometry_correction,No
+Acoustic Blankets,Restoration mode supported,supports_crack_repair,No
+Acoustic Blankets,Restoration mode supported,supports_local_feature_reconstruction,No
+Acoustic Blankets,Process burden,verification_difficulty,Medium
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_material_loss,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_surface_wear,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_crack_fracture,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_deformation_distortion,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_broken_feature,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_seizure_motion_impairment,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_dimensional_deviation,No
+Monitoring Systems (PROTOR/DATS),Damage mechanism addressed,addresses_contamination_deposit,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_structural_section,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_interface_joint,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_bore_seat,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_rotating_surface,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_flow_surface,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_fastening_feature,No
+Monitoring Systems (PROTOR/DATS),Affected zone suitability,suited_for_sensing_feature,Yes
+Monitoring Systems (PROTOR/DATS),Restoration mode supported,supports_surface_finishing,No
+Monitoring Systems (PROTOR/DATS),Restoration mode supported,supports_material_build_up,No
+Monitoring Systems (PROTOR/DATS),Restoration mode supported,supports_geometry_correction,No
+Monitoring Systems (PROTOR/DATS),Restoration mode supported,supports_crack_repair,No
+Monitoring Systems (PROTOR/DATS),Restoration mode supported,supports_local_feature_reconstruction,No
+Monitoring Systems (PROTOR/DATS),Process burden,verification_difficulty,Medium
