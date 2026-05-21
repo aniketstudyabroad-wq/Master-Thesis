@@ -150,9 +150,6 @@ def parse_csv_upload(content_type: str, body: bytes) -> tuple[str | None, bytes]
             continue
 
         payload = part.get_payload(decode=True) or b""
-        if not payload:
-            raise ValueError("Uploaded CSV file is empty.")
-
         return params.get("filename"), payload
 
     raise ValueError("Missing CSV file upload.")

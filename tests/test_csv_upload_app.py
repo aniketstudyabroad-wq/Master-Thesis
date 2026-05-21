@@ -27,6 +27,14 @@ class CsvUploadAppTests(unittest.TestCase):
         self.assertEqual("sizes.csv", filename)
         self.assertEqual(b"a,b\n1,2\n", payload)
 
+    def test_parse_csv_upload_allows_empty_files(self) -> None:
+        content_type, body = multipart_body(b"", "empty.csv")
+
+        filename, payload = parse_csv_upload(content_type, body)
+
+        self.assertEqual("empty.csv", filename)
+        self.assertEqual(b"", payload)
+
     def test_parse_csv_upload_requires_multipart_form(self) -> None:
         with self.assertRaisesRegex(ValueError, "multipart/form-data"):
             parse_csv_upload("text/plain", b"a,b\n")

@@ -34,7 +34,7 @@ This repository also includes a small Python-only CSV upload page that counts:
 Run it locally with:
 
 ```bash
-python csv_upload_app.py
+python3 csv_upload_app.py
 ```
 
 Then open http://127.0.0.1:8000 and upload a UTF-8 CSV file.
@@ -42,5 +42,5 @@ Then open http://127.0.0.1:8000 and upload a UTF-8 CSV file.
 Run tests with:
 
 ```bash
-python -m unittest
+python3 -m unittest
 ```
